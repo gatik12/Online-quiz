@@ -1,0 +1,107 @@
+{
+    "math": [
+      {
+        "question": "What is 3 + 5?",
+        "options": ["5", "8", "9", "7"],
+        "answer": "8"
+      },
+      {
+        "question": "What is 12 × 2?",
+        "options": ["24", "26", "20", "22"],
+        "answer": "24"
+      },
+      {
+        "question": "What is 100 ÷ 10?",
+        "options": ["5", "10", "15", "20"],
+        "answer": "10"
+      },
+      {
+        "question": "Solve: 3² + 4²",
+        "options": ["25", "12", "18", "21"],
+        "answer": "25"
+      },
+      {
+        "question": "What is the square root of 144?",
+        "options": ["11", "12", "14", "13"],
+        "answer": "12"
+      },
+      {
+        "question": "What is the value of π (up to 2 decimal places)?",
+        "options": ["3.12", "3.14", "3.15", "3.10"],
+        "answer": "3.14"
+      },
+      {
+        "question": "What is 15% of 200?",
+        "options": ["30", "25", "20", "35"],
+        "answer": "30"
+      },
+      {
+        "question": "Solve: (3 + 5) × 2",
+        "options": ["13", "14", "16", "18"],
+        "answer": "16"
+      },
+      {
+        "question": "What is 2³ × 3²?",
+        "options": ["72", "36", "48", "144"],
+        "answer": "72"
+      },
+      {
+        "question": "What is the derivative of x²?",
+        "options": ["x", "2x", "x²", "2"],
+        "answer": "2x"
+      }
+    ],
+    "social": [
+      {
+        "question": "Who is the Father of the Nation (India)?",
+        "options": ["Gandhi", "Nehru", "Bose", "Ambedkar"],
+        "answer": "Gandhi"
+      },
+      {
+        "question": "Who wrote the Indian Constitution?",
+        "options": ["Ambedkar", "Gandhi", "Patel", "Azad"],
+        "answer": "Ambedkar"
+      },
+      {
+        "question": "When did India gain independence?",
+        "options": ["1947", "1950", "1948", "1945"],
+        "answer": "1947"
+      },
+      {
+        "question": "Who was the first President of India?",
+        "options": ["Dr. Rajendra Prasad", "Ambedkar", "Gandhi", "Nehru"],
+        "answer": "Dr. Rajendra Prasad"
+      },
+      {
+        "question": "What is the capital of Rajasthan?",
+        "options": ["Udaipur", "Jaipur", "Jodhpur", "Bikaner"],
+        "answer": "Jaipur"
+      },
+      {
+        "question": "In which year was the Indian Constitution adopted?",
+        "options": ["1949", "1950", "1952", "1948"],
+        "answer": "1949"
+      },
+      {
+        "question": "Which movement did Gandhi lead in 1930?",
+        "options": ["Quit India", "Dandi March", "Non-cooperation", "Khilafat"],
+        "answer": "Dandi March"
+      },
+      {
+        "question": "Where is the Sanchi Stupa located?",
+        "options": ["Madhya Pradesh", "Bihar", "Uttar Pradesh", "Odisha"],
+        "answer": "Madhya Pradesh"
+      },
+      {
+        "question": "Which Mughal emperor built the Taj Mahal?",
+        "options": ["Akbar", "Shah Jahan", "Aurangzeb", "Babur"],
+        "answer": "Shah Jahan"
+      },
+      {
+        "question": "Who was known as Iron Man of India?",
+        "options": ["Sardar Vallabhbhai Patel", "Bose", "Ambedkar", "Gokhale"],
+        "answer": "Sardar Vallabhbhai Patel"
+      }
+    ]
+  }
+  

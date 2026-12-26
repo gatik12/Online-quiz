@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Result</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>🎉 Quiz Results</h2>
+  <p id="username-result"></p>
+  <p id="score-result"></p>
+  <p id="remark"></p>
+  <button onclick="window.location.href='quiz.html'">Try Again</button>
+  <button onclick="window.location.href='index.html'">Back to Home</button>
+
+  <script>
+    const username = localStorage.getItem("quizUsername");
+    const score = localStorage.getItem("quizScore") || 0;
+    document.getElementById("username-result").textContent = `Great job, ${username}!`;
+    document.getElementById("score-result").textContent = `Your score: ${score}/10`;
+
+    const remark = document.getElementById("remark");
+    if (score >= 8) {
+      remark.textContent = "🏆 Excellent!";
+    } else if (score >= 5) {
+      remark.textContent = "👍 Good try!";
+    } else {
+      remark.textContent = "💡 Try again for a better score!";
+    }
+  </script>
+</body>
+</html>
